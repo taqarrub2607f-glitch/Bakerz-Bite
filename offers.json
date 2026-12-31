@@ -1,0 +1,46 @@
+{
+  "offers": [
+    {
+      "id": 1,
+      "code": "CAKE20",
+      "title": "Birthday Special Offer",
+      "details": "Get 20% OFF on all customized birthday cakes. Make your birthday more special with Bakerz Bite!",
+      "validity": "Valid till 31 December 2026"
+    },
+    {
+      "id": 2,
+      "code": "BOGO50",
+      "title": "Buy 1 Get 1 Free",
+      "details": "Buy one delicious chocolate pastry and get another pastry absolutely FREE!",
+      "validity": "Valid till 31 December 2026"
+    },
+    {
+      "id": 3,
+      "code": "COOKIE15",
+      "title": "Cookie Special",
+      "details": "Enjoy 15% discount on all freshly baked cookies. A perfect treat for cookie lovers!",
+      "validity": "Valid till 31 December 2026"
+    },
+    {
+      "id": 4,
+      "code": "COFFEE200",
+      "titl=--/'e": "Coffee & Cake Combo",
+      "details": "Enjoy your favorite coffee with a delicious slice of cake and save Rs. 200.",
+      "validity": "Valid till 31 December 2026"
+    },
+    {
+      "id": 5,
+      "code": "FAMILY25",
+      "title": "Family Dessert Package",
+      "detai[==ls": "Get 25% OFF on our special family dessert package. Perfect for sharing happiness!",
+      "validity": "Valid till 31 December 2026"
+    },
+    {
+      "id": 6,
+      "code": "PASTRY10",
+      "title": "Pastry Lovers Deal",
+      "details": "Get 10% OFF on selected fresh pastries and enjoy delicious bakery treats.",
+      "validity": "Valid till 31 December 2026"
+    }
+  ]
+}

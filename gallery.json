@@ -1,0 +1,54 @@
+{
+  "gallery": [
+    {
+      "id": 1,
+      "name": "Chocolate Truffle Cake",
+      "image": "images/gallery/chocolate-cake.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Strawberry Cake",
+      "image": "images/gallery/strawberry-cake.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Chocolate Croissant",
+      "image": "images/gallery/croissant.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Vanilla Cupcakes",
+      "image": "images/gallery/cupcakes.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Chocolate Chip Cookies",
+      "image": "images/gallery/cookies.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Fresh Apple Pie",
+      "image": "images/gallery/apple-pie.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Glazed Donuts",
+      "image": "images/gallery/donuts.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Fresh Bakery Bread",
+      "image": "images/gallery/bread.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Blueberry Muffins",
+      "image": "images/gallery/muffins.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Bakerz Bite Coffee",
+      "image": "images/gallery/coffee.jpg"
+    }
+  ]
+}

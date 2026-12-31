@@ -1,0 +1,123 @@
+{
+    "products": [
+        {
+            "id": "cake-01",
+            "name": "Belgian Truffle Fudge Cake",
+            "category": "Cakes",
+            "dietary": "Eggless Option",
+            "price": 2450,
+            "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80",
+            "description": "Rich layered dark chocolate sponge soaked in espresso syrup with silky Belgian ganache.",
+            "ingredients": [
+                "Unbleached flour",
+                "Real butter",
+                "Heavy cream",
+                "70% dark couverture chocolate",
+                "Free-range eggs",
+                "Cocoa powder"
+            ]
+        },
+        {
+            "id": "past-01",
+            "name": "Classic French Butter Croissant",
+            "category": "Pastries",
+            "dietary": "Classic",
+            "price": 480,
+            "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+            "description": "Flaky, honeycomb-crumbed laminated pastry baked golden every morning.",
+            "ingredients": [
+                "Unbleached bread flour",
+                "Cultured dairy butter",
+                "Whole milk",
+                "Yeast",
+                "Sea salt"
+            ]
+        },
+        {
+            "id": "cook-01",
+            "name": "Brown Butter Sea Salt Chunk Cookie",
+            "category": "Cookies",
+            "dietary": "Classic",
+            "price": 350,
+            "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80",
+            "description": "Crisp edges and gooey center loaded with dark chocolate chunks and flaky sea salt.",
+            "ingredients": [
+                "Browned real butter",
+                "Unbleached flour",
+                "Brown sugar",
+                "Dark chocolate chunks",
+                "Vanilla bean",
+                "Flaky sea salt"
+            ]
+        },
+        {
+            "id": "pie-01",
+            "name": "Spiced Honey Apple Pie",
+            "category": "Pies",
+            "dietary": "Classic",
+            "price": 1850,
+            "image": "https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?auto=format&fit=crop&w=800&q=80",
+            "description": "Tender spiced apples folded with wildflower honey inside a lattice butter crust.",
+            "ingredients": [
+                "Crisp apples",
+                "Unbleached flour",
+                "Real butter",
+                "Wildflower honey",
+                "Cinnamon",
+                "Nutmeg",
+                "Lemon zest"
+            ]
+        },
+        {
+            "id": "merch-01",
+            "name": "Bakerz Bite Ceramic Mug",
+            "category": "Merchandise",
+            "dietary": "Merch",
+            "price": 1200,
+            "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?auto=format&fit=crop&w=800&q=80",
+            "description": "12 oz stoneware mug featuring the Bakerz Bite crest—dishwasher and microwave safe.",
+            "ingredients": [
+                "Lead-free glazed stoneware ceramic",
+                "Kiln-fired logo decal"
+            ]
+        },
+        {
+            "id": "merch-02",
+            "name": "Bakerz Bite Canvas Tote Bag",
+            "category": "Merchandise",
+            "dietary": "Merch",
+            "price": 1500,
+            "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
+            "description": "Heavy-duty natural cotton tote with reinforced handles for bakery runs.",
+            "ingredients": [
+                "100% 12oz unbleached cotton canvas",
+                "Reinforced stitched straps"
+            ]
+        },
+        {
+            "id": "merch-03",
+            "name": "Bakerz Bite Cold-Brew Glass",
+            "category": "Merchandise",
+            "dietary": "Merch",
+            "price": 1100,
+            "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80",
+            "description": "16 oz borosilicate café glass ideal for iced lattes and cold brews.",
+            "ingredients": [
+                "Heat-resistant borosilicate glass"
+            ]
+        },
+        {
+            "id": "merch-04",
+            "name": "Bakerz Bite Serving Tray",
+            "category": "Merchandise",
+            "dietary": "Merch",
+            "price": 2200,
+            "image": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=800&q=80",
+            "description": "Brushed walnut-finish wooden tray with side handles for pastries and tea sets.",
+            "ingredients": [
+                " sustainably sourced hardwood",
+                "Food-safe matte finish"
+            ]
+        }
+    ]
+}
